@@ -1,0 +1,23 @@
+﻿{
+  "name": "RTL_433 Vevor",
+  "version": "1.0",
+  "slug": "rtl_433_vevor",
+  "description": "Add-on para rtl_433 con soporte Flex decoder para Vevor 7-in-1",
+  "arch": ["armv7", "armhf", "aarch64"],
+  "startup": "application",
+  "boot": "auto",
+  "options": {
+    "MQTT_USER": "homeassistant",
+    "MQTT_PASS": "",
+    "MQTT_HOST": "homeassistant"
+  },
+  "schema": {
+    "MQTT_USER": "str",
+    "MQTT_PASS": "str",
+    "MQTT_HOST": "str"
+  },
+  "ports": {},
+  "map": ["config:rw"],
+  "host_network": true,
+  "devices": ["/dev/swradio0"]
+}
